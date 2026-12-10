@@ -17061,6 +17061,30 @@
     ]
   },
   {
+    "id": "1305582",
+    "name": "Kilo Desktop",
+    "slug": "kilo-desktop",
+    "tagline": "Run coding agents side by side in one window",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format",
+    "votesCount": 164,
+    "commentsCount": 15,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/CSKUZKRD7DA4VC",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Open Source"
+      },
+      {
+        "name": "Developer Tools"
+      }
+    ]
+  },
+  {
     "id": "1153739",
     "name": "Willow Scribe",
     "slug": "willow-scribe",
@@ -17699,6 +17723,30 @@
       },
       {
         "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1351243",
+    "name": "Bond",
+    "slug": "bond",
+    "tagline": "The AI manager for your work",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=format",
+    "votesCount": 159,
+    "commentsCount": 20,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/7YMQ3OX44BLXCB",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Email"
+      },
+      {
+        "name": "Productivity"
       },
       {
         "name": "Artificial Intelligence"
@@ -26726,6 +26774,30 @@
       },
       {
         "name": "Video"
+      }
+    ]
+  },
+  {
+    "id": "1353406",
+    "name": "AI Search Console by Writesonic",
+    "slug": "ai-search-console-by-writesonic",
+    "tagline": "Search Console for ChatGPT: from mention to conversion",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/162de898-53e7-4e27-b436-3842fe7c3c50/dbe43130bba97c099eed0157cbd2d45ba63c29201f5b7d97158b661ac61dc966.png?auto=format",
+    "votesCount": 119,
+    "commentsCount": 35,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/PDVM74DG3FRKBD",
+    "category": "marketing",
+    "topics": [
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "SEO"
       }
     ]
   },
@@ -36384,6 +36456,30 @@
     ]
   },
   {
+    "id": "1352678",
+    "name": "Tavus PAL Portal",
+    "slug": "tavus-pal-portal",
+    "tagline": "In-person AI kiosk that talks, listens and takes orders",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/c2bb18a4-f587-45b8-b785-84a113beeb3f.png?auto=format",
+    "votesCount": 98,
+    "commentsCount": 2,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/TQLWXKRD6ISJLJ",
+    "category": "chatbot",
+    "topics": [
+      {
+        "name": "Customer Communication"
+      },
+      {
+        "name": "Hardware"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
     "id": "1196837",
     "name": "Amami",
     "slug": "amami",
@@ -37542,6 +37638,24 @@
       {
         "name": "Developer Tools"
       },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352597",
+    "name": "Ideogram 4.6 Dev",
+    "slug": "ideogram-4-6-dev",
+    "tagline": "Open-weights image editing model you can run on 24 GB",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/f9f4ccaa-df30-4c59-bf35-ba1332176dd5.png?auto=format",
+    "votesCount": 95,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/ZJKZZBYMP3DGOS",
+    "category": "image",
+    "topics": [
       {
         "name": "Artificial Intelligence"
       }
@@ -40541,6 +40655,24 @@
       },
       {
         "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1350657",
+    "name": "Ink",
+    "slug": "ink",
+    "tagline": "Remove AI slop from text while keeping facts and meaning.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/973d6244-e2b1-424a-a658-0de47345feee/146d360ab07f6075ad9159be5226111d0cdbc7ec4b0d2d3cd5b5e660be803e80.png?auto=format",
+    "votesCount": 90,
+    "commentsCount": 15,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/PWQJ43VJXJAZHI",
+    "category": "writing",
+    "topics": [
+      {
+        "name": "Writing"
       }
     ]
   },
@@ -45033,6 +45165,54 @@
     ]
   },
   {
+    "id": "1351803",
+    "name": "MiniMax Code",
+    "slug": "minimax-code",
+    "tagline": "Coding harness and desktop agent built for token efficiency",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/bc058428-75cd-4e38-92e9-c4e055bd1599.png?auto=format",
+    "votesCount": 83,
+    "commentsCount": 2,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/5MLXM3RVVFT65U",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1313526",
+    "name": "Smooth AI",
+    "slug": "smooth-ai",
+    "tagline": "Real-time AI for global professionals",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/880d7b3d-1b61-4eeb-a03a-c64e06299f2f.png?auto=format",
+    "votesCount": 83,
+    "commentsCount": 14,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/WMUPSA3T7M3Z5S",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Meetings"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
     "id": "1177644",
     "name": "NeuralAgent 3.0",
     "slug": "neuralagent-3-0",
@@ -45566,6 +45746,30 @@
     "createdAt": "2026-12-06T08:01:00Z",
     "website": "https://www.producthunt.com/r/LD4JODPPDPTXUL",
     "category": "image",
+    "topics": [
+      {
+        "name": "Open Source"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352551",
+    "name": "Encore",
+    "slug": "encore",
+    "tagline": "Let your agent ship to production in your own cloud",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b9d15816-850c-440e-a223-6038a6508711.png?auto=format",
+    "votesCount": 82,
+    "commentsCount": 6,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/3UUKJWTJ2WHWDM",
+    "category": "coding",
     "topics": [
       {
         "name": "Open Source"
@@ -48366,6 +48570,30 @@
     ]
   },
   {
+    "id": "1351922",
+    "name": "Dotmail by OpenAI",
+    "slug": "dotmail-by-openai",
+    "tagline": "Give your ChatGPT agent its own email address",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/65dccfcc-fb08-4486-a64d-a56f0f239251.jpeg?auto=format",
+    "votesCount": 78,
+    "commentsCount": 2,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/SF4WFSCLZVSYMY",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Email"
+      },
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
     "id": "1204092",
     "name": "Plow Mac App",
     "slug": "plow-mac-app",
@@ -49115,6 +49343,30 @@
       },
       {
         "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352607",
+    "name": "Paranormal Activity Monitor",
+    "slug": "paranormal-activity-monitor",
+    "tagline": "Kill what your agent left running on your Mac.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/9c986e48-98de-4193-98eb-152c5c9d1040/4ee2073f2dfb0cc6eb32392e65f682e8bdbcb60ff2e369121523bd020dfd0883.png?auto=format",
+    "votesCount": 77,
+    "commentsCount": 6,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/XKGB4H2PQWTBFQ",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Apple"
+      },
+      {
+        "name": "Vibe coding"
       }
     ]
   },
@@ -50042,6 +50294,30 @@
       },
       {
         "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352652",
+    "name": "Gemini Minis",
+    "slug": "gemini-minis",
+    "tagline": "An agent model built for privacy and teamwork",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b3f4bbb9-8657-4eec-a120-9c6ab40a955f.jpeg?auto=format",
+    "votesCount": 76,
+    "commentsCount": 0,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/TOPENJGCLKDTB3",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Task Management"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Search"
       }
     ]
   },
@@ -51012,6 +51288,30 @@
     ]
   },
   {
+    "id": "1351541",
+    "name": "Nothing Ear (note)",
+    "slug": "nothing-ear-note",
+    "tagline": "Earbuds with a charging case that records meetings",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/9b2e34f7-f48a-4a28-ba1a-462a4755ce29.jpeg?auto=format",
+    "votesCount": 75,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/SW3YTNIZX34TVI",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Notes"
+      },
+      {
+        "name": "Hardware"
+      }
+    ]
+  },
+  {
     "id": "1202861",
     "name": "valv",
     "slug": "valv",
@@ -51866,6 +52166,27 @@
       },
       {
         "name": "Business Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1350730",
+    "name": "AI Race 2026",
+    "slug": "ai-race-2026",
+    "tagline": "Relive AI evolving in 2026 & call the winner for 2027",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/c9c11092-3f0f-48c7-a663-289a22549194.svg?auto=format",
+    "votesCount": 74,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/74MR5ZUSH3A43X",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Tech"
       }
     ]
   },
@@ -53454,6 +53775,30 @@
     ]
   },
   {
+    "id": "1352288",
+    "name": "Recap",
+    "slug": "recap",
+    "tagline": "Open-source session replay that runs in your own Supabase",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/36595d1b-bea7-4f2a-bae1-2113174ac95c.png?auto=format",
+    "votesCount": 72,
+    "commentsCount": 6,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/3DFUT6JCH67L4R",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Open Source"
+      },
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Developer Tools"
+      }
+    ]
+  },
+  {
     "id": "1178312",
     "name": "Rosply",
     "slug": "rosply",
@@ -54209,6 +54554,30 @@
       },
       {
         "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1353028",
+    "name": "Dicta",
+    "slug": "dicta",
+    "tagline": "Local dictation with voice triggers for custom actions",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/5d32cf62-b01d-4b23-977f-a6fc27c633eb/e72541ab5639bd68053d6ccb718dd66b53c911e558c7b9c2fe6dbaf8ea2728eb.png?auto=format",
+    "votesCount": 71,
+    "commentsCount": 3,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/DSKGEQFP7SBU4Y",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Mac"
+      },
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Privacy"
       }
     ]
   },
@@ -58200,6 +58569,30 @@
     ]
   },
   {
+    "id": "1352336",
+    "name": "baton",
+    "slug": "baton",
+    "tagline": "Keep coding when one Claude subscription runs out",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/7fcaca49-6019-4ea7-aedd-e755379955e7/0e2b7ecc9dd9abd371c3798ab79247402184630b0966554328b6a6dce9b4a50a.png?auto=format",
+    "votesCount": 66,
+    "commentsCount": 4,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/D3DNVUFEPV7IAC",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Mac"
+      },
+      {
+        "name": "Open Source"
+      },
+      {
+        "name": "Developer Tools"
+      }
+    ]
+  },
+  {
     "id": "1190362",
     "name": "TypeUI",
     "slug": "typeui",
@@ -58745,6 +59138,54 @@
       },
       {
         "name": "Basketball"
+      }
+    ]
+  },
+  {
+    "id": "1352983",
+    "name": "camelRun by camelAI",
+    "slug": "camelrun-by-camelai",
+    "tagline": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/b00abb83-9f16-4ea7-be63-6d02d019ec5f/ab1ce3ad7120ddf5cb455b9aca7494a0dd57d832dc917c225af30da6b9762816.png?auto=format",
+    "votesCount": 65,
+    "commentsCount": 2,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/OMFVB4JZROTWZG",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Open Source"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1348003",
+    "name": "Ownfeed 2.0",
+    "slug": "ownfeed-2-0",
+    "tagline": "One feed of Reddit & X posts that need your product",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/5a6c9112-e816-4f2e-9f9a-b29677042836.png?auto=format",
+    "votesCount": 65,
+    "commentsCount": 2,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/ZL4TSGGAZQYWAB",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Growth Hacking"
+      },
+      {
+        "name": "Artificial Intelligence"
       }
     ]
   },
@@ -59562,6 +60003,54 @@
     ]
   },
   {
+    "id": "1348909",
+    "name": "Sky by SKYLARK",
+    "slug": "sky-by-skylark",
+    "tagline": "Your AI travel concierge for luxury hotels",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/d7ec98f3-4e11-490c-b440-dfb5bd07cd07.png?auto=format",
+    "votesCount": 64,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/SF3QXSOO4UTV62",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Travel"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Hotels"
+      }
+    ]
+  },
+  {
+    "id": "1351563",
+    "name": "Crew Chief",
+    "slug": "crew-chief",
+    "tagline": "Claude Code as a manager that picks the best model per task",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/71fd3216-6139-41cf-b8eb-57dfd7c1e00c.svg?auto=format",
+    "votesCount": 64,
+    "commentsCount": 6,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/ZDNKWR2L56HIHA",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Open Source"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
     "id": "1203618",
     "name": "SwiftScale Software",
     "slug": "swiftscale-software",
@@ -60203,6 +60692,30 @@
       },
       {
         "name": "Developer Tools"
+      }
+    ]
+  },
+  {
+    "id": "1352275",
+    "name": "Laminary",
+    "slug": "laminary",
+    "tagline": "Each team's AI sees pending, in progress, and complete code",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/9ae0e8ef-2ef8-46c5-9c9b-174dc377a0d4.jpeg?auto=format",
+    "votesCount": 63,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/6FIZHV6TTIE5KV",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
       }
     ]
   },
@@ -75872,6 +76385,30 @@
       },
       {
         "name": "Vibe coding"
+      }
+    ]
+  },
+  {
+    "id": "1340835",
+    "name": "Mermaid API",
+    "slug": "mermaid-api",
+    "tagline": "Validate, render, generate, and repair Mermaid diagrams",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/ed3adb6e-cdb0-43ca-8bf9-127a642a83ce.png?auto=format",
+    "votesCount": 15,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/IS35JQAW2PN66T",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "API"
+      },
+      {
+        "name": "Developer Tools"
       }
     ]
   },
@@ -109062,6 +109599,30 @@
     ]
   },
   {
+    "id": "1344063",
+    "name": "Visla: Scenario-Based Video",
+    "slug": "visla-scenario-based-video",
+    "tagline": "Bring workplace conversations to life with AI video",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/8e23932f-caa5-4986-aff0-6d2c74a6dceb.png?auto=format",
+    "votesCount": 8,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/DEZSGO2QFZPCC5",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Education"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Video"
+      }
+    ]
+  },
+  {
     "id": "1177342",
     "name": "Blazly GEO",
     "slug": "blazly-geo",
@@ -135485,6 +136046,27 @@
       },
       {
         "name": "GitHub"
+      }
+    ]
+  },
+  {
+    "id": "1352099",
+    "name": "GradeLab | Handwritten Grading",
+    "slug": "gradelab-handwritten-grading",
+    "tagline": "AI grading for handwritten exams, online tests & assignments",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/f400d5e7-ff9b-4be6-bc37-09cb9d94a757.png?auto=format",
+    "votesCount": 6,
+    "commentsCount": 3,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/ZHOSGOLSGWAKOY",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Education"
+      },
+      {
+        "name": "Artificial Intelligence"
       }
     ]
   },
@@ -189674,6 +190256,78 @@
       },
       {
         "name": "Food & Drink"
+      }
+    ]
+  },
+  {
+    "id": "1300627",
+    "name": "ScholarThread",
+    "slug": "scholarthread",
+    "tagline": "Papers, notes and cited AI answers in one workspace",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/e428e9eb-5a44-4a3a-85f8-a59a37afc901.svg?auto=format",
+    "votesCount": 4,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/HZQB2J7252PV3S",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Notes"
+      },
+      {
+        "name": "Education"
+      }
+    ]
+  },
+  {
+    "id": "1337706",
+    "name": "Agent Office",
+    "slug": "agent-office",
+    "tagline": "AI employees for every department",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/39888146-de4c-467f-9e38-ba19f5604ebb.svg?auto=format",
+    "votesCount": 4,
+    "commentsCount": 0,
+    "createdAt": "2026-12-10T08:00:00Z",
+    "website": "https://www.producthunt.com/r/BZIXTSAGQQX2DI",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Sales"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352485",
+    "name": "Anitilo",
+    "slug": "anitilo",
+    "tagline": "AI support and sales agent that answers from your own data",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/919bf250-aef1-4136-9f59-5d4b71aca2c5.png?auto=format",
+    "votesCount": 4,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/HB3WNUDL42BXTD",
+    "category": "chatbot",
+    "topics": [
+      {
+        "name": "Customer Success"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "E-Commerce"
       }
     ]
   },
@@ -267311,6 +267965,198 @@
       },
       {
         "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1353448",
+    "name": "BURU",
+    "slug": "buru",
+    "tagline": "The memory layer for your AI",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/01479921-1bf7-4cb1-ad50-89bfd5571281.png?auto=format",
+    "votesCount": 3,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/G7WQXENZ6WXAD5",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1349860",
+    "name": "Buddy AI Note",
+    "slug": "buddy-ai-note",
+    "tagline": "A to-do list that hands back finished Word and Excel files",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/2b54f041-bd45-4aff-a4db-41a053c3f05a/2c0aab7226c7ec6ca06d61faa30ecff347c2f478742cce2b1945d7e125d51e51.png?auto=format",
+    "votesCount": 3,
+    "commentsCount": 3,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/C7CEGN2AYTQDQ6",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Task Management"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1338114",
+    "name": "EZhog",
+    "slug": "ezhog",
+    "tagline": "Build, customize, and embed interactive quizzes and forms",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/c15c7cd8-6699-4491-a9e7-cea50a29835e.jpeg?auto=format",
+    "votesCount": 3,
+    "commentsCount": 4,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/TCFYFEZWJX4ZLT",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Sales"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1350468",
+    "name": "Consent Pro",
+    "slug": "consent-pro",
+    "tagline": "AI-powered cookie consent for any website",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/54e31553-d5b1-4ef5-ba70-5f9be170dd8e.png?auto=format",
+    "votesCount": 3,
+    "commentsCount": 2,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/4ENH4VVZGCLRO4",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Privacy"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Vibe coding"
+      }
+    ]
+  },
+  {
+    "id": "1347505",
+    "name": "Adora7X",
+    "slug": "adora7x",
+    "tagline": "AI-Powered Business Growth Platform",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/6f3de15d-cdd7-489f-988c-154e7cafdbdd.png?auto=format",
+    "votesCount": 3,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/QU3YWGNRSK3CFB",
+    "category": "marketing",
+    "topics": [
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Advertising"
+      },
+      {
+        "name": "SaaS"
+      }
+    ]
+  },
+  {
+    "id": "1353007",
+    "name": "Scuba",
+    "slug": "scuba",
+    "tagline": "Cloud crawler for technical SEO/AIO. No enterprise tax.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/65cbaeaa-123d-4b7e-92b5-4c757a7b5f00.jpeg?auto=format",
+    "votesCount": 3,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/XMM3HJIIPSPLZK",
+    "category": "image",
+    "topics": [
+      {
+        "name": "SEO"
+      },
+      {
+        "name": "SaaS"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1348966",
+    "name": "Motion SDK",
+    "slug": "motion-sdk",
+    "tagline": "Open-source 3D engine where agents write typed TypeScript",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/6c5f6ae3-39f8-4bc2-8b16-b2fbeca2bb93.png?auto=format",
+    "votesCount": 3,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/EX7UVLCK3RX443",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Open Source"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1336905",
+    "name": "DearSanctum",
+    "slug": "dearsanctum",
+    "tagline": "A house of AI keepers who turn your worries into keepsakes",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/93c73d3f-d238-4a90-bb7d-33541d71c2d6.png?auto=format",
+    "votesCount": 3,
+    "commentsCount": 3,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/QWCZOPOVDJ2OPA",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Games"
+      },
+      {
+        "name": "Lifestyle"
       }
     ]
   },
@@ -407271,6 +408117,150 @@
     ]
   },
   {
+    "id": "1352717",
+    "name": "PaperTape",
+    "slug": "papertape",
+    "tagline": "113 free PDF, OCR, plagiarism & AI tools — 0 bytes uploaded",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/1a389a57-0021-4539-873d-1da8e0039b51.png?auto=format",
+    "votesCount": 2,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/WCAEJVLNWN3GR5",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Privacy"
+      },
+      {
+        "name": "Developer Tools"
+      }
+    ]
+  },
+  {
+    "id": "1226303",
+    "name": "posts.design",
+    "slug": "posts-design",
+    "tagline": "See what real brands actually ship to socials",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/3399c9ea-8ac0-4b61-8038-395c8b43ab34.gif?auto=format",
+    "votesCount": 2,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/NZH2XN2Z247PQ2",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Design Tools"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1084090",
+    "name": "Zillinity",
+    "slug": "zillinity",
+    "tagline": "Turn your mood into a personalized wellness space",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/37d8b960-1582-4f48-bf03-b38f787017f2.png?auto=format",
+    "votesCount": 2,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/NTEEEC5O4J6GHE",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Health & Fitness"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Lifestyle"
+      }
+    ]
+  },
+  {
+    "id": "1084090",
+    "name": "Zillinity",
+    "slug": "zillinity",
+    "tagline": "Turn your mood into a personalized wellness space",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/37d8b960-1582-4f48-bf03-b38f787017f2.png?auto=format",
+    "votesCount": 2,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/NTEEEC5O4J6GHE",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Health & Fitness"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Lifestyle"
+      }
+    ]
+  },
+  {
+    "id": "1316632",
+    "name": "Clavy",
+    "slug": "clavy",
+    "tagline": "AI for high-stakes knowledge work",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/951ddd60-8707-4061-a309-7b0dd22360b6.png?auto=format",
+    "votesCount": 2,
+    "commentsCount": 3,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/3HEBBX476HYIKQ",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Spreadsheets"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1347978",
+    "name": "WeAllPeek",
+    "slug": "weallpeek",
+    "tagline": "Free intraday quantitative data on US markets",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/d782a632-71e7-4465-840c-5367c7b36f3e.png?auto=format",
+    "votesCount": 2,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/ZKJY6WYTRJYMYM",
+    "category": "finance",
+    "topics": [
+      {
+        "name": "Investing"
+      },
+      {
+        "name": "Finance"
+      },
+      {
+        "name": "Data"
+      }
+    ]
+  },
+  {
     "id": "1183421",
     "name": "Identify This",
     "slug": "identify-this",
@@ -473091,6 +474081,960 @@
     ]
   },
   {
+    "id": "1352405",
+    "name": "Catharsis",
+    "slug": "catharsis",
+    "tagline": "the AI grant writer for nonprofits",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/a4b39f50-0cb2-4611-b4ba-37ea9ab42424.jpeg?auto=format",
+    "votesCount": 1,
+    "commentsCount": 3,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/KTOJY4OTML65EK",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Writing"
+      },
+      {
+        "name": "Charity & Giving"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352709",
+    "name": "Terndesk",
+    "slug": "terndesk",
+    "tagline": "Fast keyboard-first email with a CLI. Your mail stays local.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/2971fd61-b0a3-4459-ade2-3ff627ca8b62.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/HJC7AJOPPJZ5W5",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Email"
+      },
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Privacy"
+      }
+    ]
+  },
+  {
+    "id": "1352189",
+    "name": "Magritte",
+    "slug": "magritte",
+    "tagline": "DTC creative engine, run by Meta ad experts",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/f1f96859-33ac-4222-9377-2b24c5a11bbc.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/QBMLSQMYWKMD2V",
+    "category": "marketing",
+    "topics": [
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Advertising"
+      },
+      {
+        "name": "E-Commerce"
+      }
+    ]
+  },
+  {
+    "id": "1346758",
+    "name": "FBAIMKT",
+    "slug": "fbaimkt",
+    "tagline": "AI Lead Radar & smart auto-poster for Facebook Groups",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/4df5c726-d4c3-42af-93f8-ca478d1ee6b0.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/WEQHMHRIWKKWF2",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Chrome Extensions"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Social media marketing"
+      }
+    ]
+  },
+  {
+    "id": "1351624",
+    "name": "referry",
+    "slug": "referry",
+    "tagline": "Free remote & AI specialist jobs in 32 languages, no login",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/2ae145ba-5b7a-4aa4-be85-a341a093f215.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/QJVVTGY62H4UOL",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Hiring"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Remote Work"
+      }
+    ]
+  },
+  {
+    "id": "1351168",
+    "name": "imageat",
+    "slug": "imageat",
+    "tagline": "AI photo & video trends, tools, APIs and MCP in one place",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/7a9ccd28-f1cd-46ff-8858-85f61c2b03e0.svg?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/6MLAXOOGOUFHH3",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Design Tools"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1346179",
+    "name": "Instanotz",
+    "slug": "instanotz",
+    "tagline": "The private notepad that never loses a tab",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/6e181546-c3ef-4ea1-9b52-b64ceffaa0d2.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/7AEPYRH2PN7BRZ",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Notes"
+      },
+      {
+        "name": "Privacy"
+      }
+    ]
+  },
+  {
+    "id": "1352490",
+    "name": "Ithy",
+    "slug": "ithy",
+    "tagline": "Multiple AIs for Deep Research",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/4af2cac7-f2f5-49aa-a4f4-1933ffb950b8.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/5D4IKKTIKZBECK",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1349232",
+    "name": "Thanks MCP",
+    "slug": "thanks-mcp",
+    "tagline": "See which AI agents use your work, and get thanked for it",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/375ba675-6d8e-453e-8802-bb8afa5a588d.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/S3BEEW5IA3X3A2",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "GitHub"
+      }
+    ]
+  },
+  {
+    "id": "1349201",
+    "name": "Product.tech",
+    "slug": "product-tech",
+    "tagline": "Help center, support chat and release notes from your repo",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/227633fc-2e07-4e91-b6f6-ed48105b5865/c0bfe9cf6b594656aa81b175ab65d097b366667533927c75b8d5a54b08241623.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/LLAP2XETFJWSGJ",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Customer Communication"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352189",
+    "name": "Magritte",
+    "slug": "magritte",
+    "tagline": "DTC creative engine, run by Meta ad experts",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/f1f96859-33ac-4222-9377-2b24c5a11bbc.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/QBMLSQMYWKMD2V",
+    "category": "marketing",
+    "topics": [
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Advertising"
+      },
+      {
+        "name": "E-Commerce"
+      }
+    ]
+  },
+  {
+    "id": "1353085",
+    "name": "Gnothi",
+    "slug": "gnothi",
+    "tagline": "Personalized books and podcasts in 25-minute chapters",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/57f6c464-de35-4fd5-a911-680a4e5e6389.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/B7ATPPCNEZMYMF",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Education"
+      },
+      {
+        "name": "Books"
+      }
+    ]
+  },
+  {
+    "id": "1349232",
+    "name": "Thanks MCP",
+    "slug": "thanks-mcp",
+    "tagline": "See which AI agents use your work, and get thanked for it",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/375ba675-6d8e-453e-8802-bb8afa5a588d.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/S3BEEW5IA3X3A2",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "GitHub"
+      }
+    ]
+  },
+  {
+    "id": "1351624",
+    "name": "referry",
+    "slug": "referry",
+    "tagline": "Free remote & AI specialist jobs in 32 languages, no login",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/2ae145ba-5b7a-4aa4-be85-a341a093f215.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/QJVVTGY62H4UOL",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Hiring"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Remote Work"
+      }
+    ]
+  },
+  {
+    "id": "1345333",
+    "name": "BookBlitzAI",
+    "slug": "bookblitzai",
+    "tagline": "AI book studio: one sentence in, a finished book out",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/fe4257d4-af0e-4679-b0c7-eba080030a21.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/O7M3AHQXFQO2MP",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Writing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Books"
+      }
+    ]
+  },
+  {
+    "id": "1351168",
+    "name": "imageat",
+    "slug": "imageat",
+    "tagline": "AI photo & video trends, tools, APIs and MCP in one place",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/7a9ccd28-f1cd-46ff-8858-85f61c2b03e0.svg?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/6MLAXOOGOUFHH3",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Design Tools"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1346179",
+    "name": "Instanotz",
+    "slug": "instanotz",
+    "tagline": "The private notepad that never loses a tab",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/6e181546-c3ef-4ea1-9b52-b64ceffaa0d2.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/7AEPYRH2PN7BRZ",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Notes"
+      },
+      {
+        "name": "Privacy"
+      }
+    ]
+  },
+  {
+    "id": "1352490",
+    "name": "Ithy",
+    "slug": "ithy",
+    "tagline": "Multiple AIs for Deep Research",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/4af2cac7-f2f5-49aa-a4f4-1933ffb950b8.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/5D4IKKTIKZBECK",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1351578",
+    "name": "cloud-drift-report",
+    "slug": "cloud-drift-report",
+    "tagline": "Find what changed in AWS outside Terraform or CloudFormation",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/861d878a-1e1c-48e4-963a-c9a2e5e05f2d/44b086e95b126162350560855ea25c0905f79a1cac814389fa15515dbb1f9f1a.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/OEXNOP4WVWGYD7",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Open Source"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "GitHub"
+      }
+    ]
+  },
+  {
+    "id": "1353461",
+    "name": "OneTag",
+    "slug": "onetag",
+    "tagline": "Put your Claude Code session in Telegram, Discord or Slack",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/0193228c-7523-4963-9969-1ec5db73004d.svg?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/CXTGB52OW7NIZI",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Open Source"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1351168",
+    "name": "imageat",
+    "slug": "imageat",
+    "tagline": "AI photo & video trends, tools, APIs and MCP in one place",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/7a9ccd28-f1cd-46ff-8858-85f61c2b03e0.svg?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/6MLAXOOGOUFHH3",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Design Tools"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1351624",
+    "name": "referry",
+    "slug": "referry",
+    "tagline": "Free remote & AI specialist jobs in 32 languages, no login",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/2ae145ba-5b7a-4aa4-be85-a341a093f215.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/QJVVTGY62H4UOL",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Hiring"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Remote Work"
+      }
+    ]
+  },
+  {
+    "id": "1352490",
+    "name": "Ithy",
+    "slug": "ithy",
+    "tagline": "Multiple AIs for Deep Research",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/4af2cac7-f2f5-49aa-a4f4-1933ffb950b8.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/5D4IKKTIKZBECK",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1349201",
+    "name": "Product.tech",
+    "slug": "product-tech",
+    "tagline": "Help center, support chat and release notes from your repo",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/227633fc-2e07-4e91-b6f6-ed48105b5865/c0bfe9cf6b594656aa81b175ab65d097b366667533927c75b8d5a54b08241623.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/LLAP2XETFJWSGJ",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Customer Communication"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1349232",
+    "name": "Thanks MCP",
+    "slug": "thanks-mcp",
+    "tagline": "See which AI agents use your work, and get thanked for it",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/375ba675-6d8e-453e-8802-bb8afa5a588d.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/S3BEEW5IA3X3A2",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "GitHub"
+      }
+    ]
+  },
+  {
+    "id": "1353461",
+    "name": "OneTag",
+    "slug": "onetag",
+    "tagline": "Put your Claude Code session in Telegram, Discord or Slack",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/0193228c-7523-4963-9969-1ec5db73004d.svg?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/CXTGB52OW7NIZI",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Open Source"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1346179",
+    "name": "Instanotz",
+    "slug": "instanotz",
+    "tagline": "The private notepad that never loses a tab",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/6e181546-c3ef-4ea1-9b52-b64ceffaa0d2.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/7AEPYRH2PN7BRZ",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Notes"
+      },
+      {
+        "name": "Privacy"
+      }
+    ]
+  },
+  {
+    "id": "1353085",
+    "name": "Gnothi",
+    "slug": "gnothi",
+    "tagline": "Personalized books and podcasts in 25-minute chapters",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/57f6c464-de35-4fd5-a911-680a4e5e6389.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/B7ATPPCNEZMYMF",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Education"
+      },
+      {
+        "name": "Books"
+      }
+    ]
+  },
+  {
+    "id": "1347873",
+    "name": "Smart PDF Resolution Enhancer (FDM AI)",
+    "slug": "smart-pdf-resolution-enhancer-fdm-ai",
+    "tagline": "Free PDF Upscaler & Enhancer: Fix Blurry PDF Quality Online",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/752f9436-421d-4010-82b6-2bd9fa14cc65.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 0,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/2CF26MS6CPIAZY",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Design Tools"
+      },
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Tech"
+      }
+    ]
+  },
+  {
+    "id": "1353257",
+    "name": "Blink Brief Live Captions",
+    "slug": "blink-brief-live-captions",
+    "tagline": "Live translated captions on every phone by QR code, free",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/ad37fb34-ef46-404c-9a07-a989c700145c.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 0,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/VDV32SYLNPB4AE",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Languages"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Live Events"
+      }
+    ]
+  },
+  {
+    "id": "1351859",
+    "name": "Poddle AI",
+    "slug": "poddle-ai",
+    "tagline": "Enterprise AI Decision Governance",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/52c9a177-8b18-4c3b-8775-80cdb8e9c788.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 0,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/LQBYLU6A42MWTL",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1335555",
+    "name": "Outlink AI",
+    "slug": "outlink-ai",
+    "tagline": "AI-native backlink building from your own inbox",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/e9f95db2-3e9c-4910-a8f8-07aa78b74eee.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/XJKXKU67JSK5TT",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Android"
+      },
+      {
+        "name": "Chrome Extensions"
+      },
+      {
+        "name": "Marketing"
+      }
+    ]
+  },
+  {
+    "id": "1353495",
+    "name": "RedPanda Vocals",
+    "slug": "redpanda-vocals",
+    "tagline": "Remove vocals for free, without uploading your audio",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/592098e8-5828-4555-8860-ade1ef22e492.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 0,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/P2SOMTPVSQLCDA",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Music"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Audio"
+      }
+    ]
+  },
+  {
+    "id": "1347912",
+    "name": "Clarity: Voice Planner",
+    "slug": "clarity-voice-planner",
+    "tagline": "Say what's on your mind, see it as a to-do list",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/d8fde7aa-f7d1-4429-8597-abf50b47bc3c.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/75JUJHLIO24UC2",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "iOS"
+      },
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Task Management"
+      }
+    ]
+  },
+  {
+    "id": "1351045",
+    "name": "ArkiVid",
+    "slug": "arkivid",
+    "tagline": "Stop guessing which YouTube videos are worth your time",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/61c0b077-aa8b-4037-892f-4908e5afd18c.jpeg?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/ZZPVPVCDF3XKYM",
+    "category": "ai-tool",
+    "topics": [
+      {
+        "name": "Chrome Extensions"
+      }
+    ]
+  },
+  {
+    "id": "1352768",
+    "name": "زرلیو",
+    "slug": "",
+    "tagline": "حسابداری طلافروشی | Gold shop accounting for Persian",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/06ef5483-aae2-4d7d-adb8-03d007e81311.svg?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/SQO7QPNU4YXCCV",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Web App"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "GitHub"
+      }
+    ]
+  },
+  {
+    "id": "1353465",
+    "name": "HowItRanked",
+    "slug": "howitranked",
+    "tagline": "Discover AI tools and compete for website rankings",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/7aa5ab5e-7fd1-4bb2-8431-54a97707ec23.svg?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/JAQDQUBRTFHV3F",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1305382",
+    "name": "ACSC by SearchShopAI",
+    "slug": "acsc-by-searchshopai",
+    "tagline": "Commerce infrastructure for AI shopping agents.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/7917463f-454a-4138-ad53-74cecf6cfdc7.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/DKP3NWOZMLQR2H",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "E-Commerce"
+      }
+    ]
+  },
+  {
+    "id": "1342673",
+    "name": "LimFx",
+    "slug": "limfx",
+    "tagline": "Explore math with AI, live graphs, and what-if experiments",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/30d26b26-9c0d-441a-9b43-d626b2a8a545/e89ce398f5b31b6f2786600733559d17b4e94d329615c6d214773dc6006e0b97.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/IDOQLI7MLJ3JM4",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Education"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1349886",
+    "name": "BeatAPI",
+    "slug": "beatapi",
+    "tagline": "AI Agent Gateway: lower-cost models, live data & MCP",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/a55d8edb-9dce-4fd3-8bb6-98e476a5becc/a6e6cd872e3d137ccee07f12c9a95268ed409e4b0e7b72b6da800b04df32cf76.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/X7KX3CHIR34VVP",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "API"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1336679",
+    "name": "Lagentry",
+    "slug": "lagentry",
+    "tagline": "AI workforce for the Arab world: calls, WhatsApp, follow-ups",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/60a6b92c-0fdb-45f6-9417-8ec9e3c5e457.png?auto=format",
+    "votesCount": 1,
+    "commentsCount": 2,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/C7X552TBYMTDLK",
+    "category": "chatbot",
+    "topics": [
+      {
+        "name": "Sales"
+      },
+      {
+        "name": "Customer Communication"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
     "id": "1178939",
     "name": "StelaxAI",
     "slug": "stelaxai",
@@ -515729,6 +517673,2307 @@
       },
       {
         "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1348480",
+    "name": "OmuType",
+    "slug": "omutype",
+    "tagline": "Voice typing keyboard with swipe to delete",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/de81d0ac-6659-4ed3-a1a7-3e5480628a91.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 2,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/AE3FUFZACBRKZZ",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Apple"
+      }
+    ]
+  },
+  {
+    "id": "1352335",
+    "name": "Engrama",
+    "slug": "engrama",
+    "tagline": "Don't edit videos. Direct your AI editing team",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/f1a9aea7-e43b-4d2f-bcc1-be5c02108397/3a6f7bd08fbb85897d01eac08745221a7a360f9ede2d79da331a59d4e236f824.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/CTWL2WTLUXKI44",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Design Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Video"
+      }
+    ]
+  },
+  {
+    "id": "1351643",
+    "name": "Vault 7 Chinese Pokémon Card Scanner",
+    "slug": "vault-7-chinese-pok-mon-card-scanner",
+    "tagline": "Free card lookup for 14,354 Simplified Chinese Pokémon cards",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b2156750-e62c-4910-8272-392bc1996232.jpeg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/TKKEHUMRBAZBUI",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Pokemon"
+      },
+      {
+        "name": "Games"
+      }
+    ]
+  },
+  {
+    "id": "1351361",
+    "name": "Doodloo: Safe AI for Kids",
+    "slug": "doodloo-safe-ai-for-kids",
+    "tagline": "Safe AI for kids: a ChatGPT alternative for children",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/6e8ed0e5-0dcb-4dc5-b0a4-f208d92c7407.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/FE2RVMJGM73L4J",
+    "category": "education",
+    "topics": [
+      {
+        "name": "Parenting"
+      },
+      {
+        "name": "Kids"
+      },
+      {
+        "name": "Education"
+      }
+    ]
+  },
+  {
+    "id": "1352806",
+    "name": "Prepco",
+    "slug": "prepco",
+    "tagline": "Mealprep companion for amateur runners with a family to feed",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/8ed98de9-4e6f-4425-a70d-ca28abb5d474.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/M2SW6RKEYLHOGS",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Health & Fitness"
+      },
+      {
+        "name": "Cooking"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1353073",
+    "name": "Dayora",
+    "slug": "dayora",
+    "tagline": "One line is enough. Your journal writes back.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/055c4d75-96d2-4841-b21b-1ccb8cc90be5.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/O7IY2EARRGIVEU",
+    "category": "writing",
+    "topics": [
+      {
+        "name": "Writing"
+      }
+    ]
+  },
+  {
+    "id": "1350744",
+    "name": "HTMLRadar",
+    "slug": "htmlradar",
+    "tagline": "Send your web page. See which part each person read.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/e2ea0ed4-0eba-41e4-a2e1-f1c2c885accd.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/YCY3LEFSVM5JZ3",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Fundraising"
+      }
+    ]
+  },
+  {
+    "id": "1311851",
+    "name": "Gamebeast",
+    "slug": "gamebeast",
+    "tagline": "Analytics with a proactive AI LiveOps team built in",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/a29ca3a6-a86a-4902-84cc-b55c7bbd11a9.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/SDKPAOR3HAYBI7",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352806",
+    "name": "Prepco",
+    "slug": "prepco",
+    "tagline": "Mealprep companion for amateur runners with a family to feed",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/8ed98de9-4e6f-4425-a70d-ca28abb5d474.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/M2SW6RKEYLHOGS",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Health & Fitness"
+      },
+      {
+        "name": "Cooking"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1351696",
+    "name": "Vaishnex AI",
+    "slug": "vaishnex-ai",
+    "tagline": "AI website and app builder, online shop and video tools",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/504f18b0-d073-4b22-aae3-a7e951e4ec91.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/Q56WK2YDP35PBL",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Website Builder"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "No-Code"
+      }
+    ]
+  },
+  {
+    "id": "1344347",
+    "name": "HAQ",
+    "slug": "haq",
+    "tagline": "Voice-first AI welfare companion for construction workers",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/f728af8b-f14c-47a7-b596-8e3d50aa3066/ce335d403c265388d0f4e46a5f673ec87c0a88679286afb0937aae6d646e542c.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/52U25ID25RDV3D",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "GitHub"
+      },
+      {
+        "name": "Social Impact"
+      }
+    ]
+  },
+  {
+    "id": "1311851",
+    "name": "Gamebeast",
+    "slug": "gamebeast",
+    "tagline": "Analytics with a proactive AI LiveOps team built in",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/a29ca3a6-a86a-4902-84cc-b55c7bbd11a9.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/SDKPAOR3HAYBI7",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352870",
+    "name": "CurveOwl",
+    "slug": "curveowl",
+    "tagline": "Smart image to cut-ready SVG, plus a free AI upscaler",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b390369c-33b1-49e5-bbf0-0bda7de448a8.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/MA2W7DMXWCVMQ4",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Design Tools"
+      },
+      {
+        "name": "Productivity"
+      }
+    ]
+  },
+  {
+    "id": "1353225",
+    "name": "RunSplit",
+    "slug": "runsplit",
+    "tagline": "See the exact step where your agent changed",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/2d39bb90-de93-4774-a2c1-f6324f58f461.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/L2AJBJDZONVGUF",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "GitHub"
+      }
+    ]
+  },
+  {
+    "id": "1228420",
+    "name": "sprkly",
+    "slug": "sprkly",
+    "tagline": "Your social scheduler, DM bot and analytics. Now one app.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/7195a778-e93f-496c-9bb1-c0baf4d2e0ec.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/5RLQGSLKUG2QTS",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Instagram"
+      },
+      {
+        "name": "Social Media"
+      }
+    ]
+  },
+  {
+    "id": "1351110",
+    "name": "Deià",
+    "slug": "dei",
+    "tagline": "Your travel taste is not their training data",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/cca1c043-5cb2-42e9-a097-58879463be06.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/E67U2ZRSI24DOO",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Privacy"
+      },
+      {
+        "name": "Travel"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1353073",
+    "name": "Dayora",
+    "slug": "dayora",
+    "tagline": "One line is enough. Your journal writes back.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/055c4d75-96d2-4841-b21b-1ccb8cc90be5.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/O7IY2EARRGIVEU",
+    "category": "writing",
+    "topics": [
+      {
+        "name": "Writing"
+      }
+    ]
+  },
+  {
+    "id": "1351696",
+    "name": "Vaishnex AI",
+    "slug": "vaishnex-ai",
+    "tagline": "AI website and app builder, online shop and video tools",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/504f18b0-d073-4b22-aae3-a7e951e4ec91.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/Q56WK2YDP35PBL",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Website Builder"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "No-Code"
+      }
+    ]
+  },
+  {
+    "id": "1316248",
+    "name": "canEYE",
+    "slug": "caneye",
+    "tagline": "Let AI do the work. You decide where it stops.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/c2957630-ba0b-4b39-9ef2-45e0352f87a3.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/R4UAXZMQMYMF2L",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Tech"
+      },
+      {
+        "name": "Shopping"
+      }
+    ]
+  },
+  {
+    "id": "1352079",
+    "name": "hey Morse",
+    "slug": "hey-morse",
+    "tagline": "Marketing data in Claude, ChatGPT, vibe-reports, plus skills",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b3d5ee6f-7b79-47c1-b110-76b5730093d3.gif?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/G7YVLRQINOU52C",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1339868",
+    "name": "Tap2Cal",
+    "slug": "tap2cal",
+    "tagline": "Share one link, everyone taps it into their own calendar",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/07e66a55-18d6-459d-b68d-bc33149535fb.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:00:00Z",
+    "website": "https://www.producthunt.com/r/UEBUSUDZNORWET",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Events"
+      },
+      {
+        "name": "Calendar"
+      }
+    ]
+  },
+  {
+    "id": "1351809",
+    "name": "MapReviewQR",
+    "slug": "mapreviewqr",
+    "tagline": "300 DPI Google review QR posters & Ask Maps SEO audit",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/602d6c27-e697-4535-b93a-dc60f615b45a.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/HCIZ4MA4WFOZG2",
+    "category": "marketing",
+    "topics": [
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "SEO"
+      },
+      {
+        "name": "SaaS"
+      }
+    ]
+  },
+  {
+    "id": "1351643",
+    "name": "Vault 7 Chinese Pokémon Card Scanner",
+    "slug": "vault-7-chinese-pok-mon-card-scanner",
+    "tagline": "Free card lookup for 14,354 Simplified Chinese Pokémon cards",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b2156750-e62c-4910-8272-392bc1996232.jpeg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/TKKEHUMRBAZBUI",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Pokemon"
+      },
+      {
+        "name": "Games"
+      }
+    ]
+  },
+  {
+    "id": "1352806",
+    "name": "Prepco",
+    "slug": "prepco",
+    "tagline": "Mealprep companion for amateur runners with a family to feed",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/8ed98de9-4e6f-4425-a70d-ca28abb5d474.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/M2SW6RKEYLHOGS",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Health & Fitness"
+      },
+      {
+        "name": "Cooking"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1316248",
+    "name": "canEYE",
+    "slug": "caneye",
+    "tagline": "Let AI do the work. You decide where it stops.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/c2957630-ba0b-4b39-9ef2-45e0352f87a3.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/R4UAXZMQMYMF2L",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Tech"
+      },
+      {
+        "name": "Shopping"
+      }
+    ]
+  },
+  {
+    "id": "1347570",
+    "name": "Moonleap",
+    "slug": "moonleap",
+    "tagline": "The leap chart that learns your baby",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/ed8a1b82-baf5-4d6d-8661-1fd98a43b749.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/7WJVPSFIW6JMRY",
+    "category": "ai-tool",
+    "topics": [
+      {
+        "name": "iOS"
+      },
+      {
+        "name": "Parenting"
+      },
+      {
+        "name": "Kids & Parenting"
+      }
+    ]
+  },
+  {
+    "id": "1352744",
+    "name": "Underseal",
+    "slug": "underseal",
+    "tagline": "Encrypted AI decisions for data you can't share",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/cd9ec343-95df-4165-8181-d800be1ba76f.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/A6DBFLMB2ZGZT2",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Privacy"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Encryption"
+      }
+    ]
+  },
+  {
+    "id": "1351696",
+    "name": "Vaishnex AI",
+    "slug": "vaishnex-ai",
+    "tagline": "AI website and app builder, online shop and video tools",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/504f18b0-d073-4b22-aae3-a7e951e4ec91.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/Q56WK2YDP35PBL",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Website Builder"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "No-Code"
+      }
+    ]
+  },
+  {
+    "id": "1353082",
+    "name": "Clavia",
+    "slug": "clavia",
+    "tagline": "AI sales assistant on WhatsApp for clinics + built-in CRM",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/f640f178-519d-4e8d-8aca-ea7a9731f5dc.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/BZT54XPOYEBZFL",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Sales"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Health"
+      }
+    ]
+  },
+  {
+    "id": "1352669",
+    "name": "PraticOS",
+    "slug": "praticos",
+    "tagline": "Say the job, AI fills in the work order",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/9cf4f141-76d2-45bf-a6da-60cdb1ba1484.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/OUVQNZ7CY5EHAT",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "SaaS"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1351361",
+    "name": "Doodloo: Safe AI for Kids",
+    "slug": "doodloo-safe-ai-for-kids",
+    "tagline": "Safe AI for kids: a ChatGPT alternative for children",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/6e8ed0e5-0dcb-4dc5-b0a4-f208d92c7407.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/FE2RVMJGM73L4J",
+    "category": "education",
+    "topics": [
+      {
+        "name": "Parenting"
+      },
+      {
+        "name": "Kids"
+      },
+      {
+        "name": "Education"
+      }
+    ]
+  },
+  {
+    "id": "1311851",
+    "name": "Gamebeast",
+    "slug": "gamebeast",
+    "tagline": "Analytics with a proactive AI LiveOps team built in",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/a29ca3a6-a86a-4902-84cc-b55c7bbd11a9.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/SDKPAOR3HAYBI7",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352222",
+    "name": "Snapful",
+    "slug": "snapful",
+    "tagline": "Four product shots from one phone photo",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/27b7bd87-9c01-4a0b-ab0c-6a5af6f70935.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/E5BM3JSHODBPOK",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Photography"
+      },
+      {
+        "name": "E-Commerce"
+      }
+    ]
+  },
+  {
+    "id": "1351010",
+    "name": "melostem",
+    "slug": "melostem",
+    "tagline": "split, sing along or edit with any song live",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/4175eedf-cc68-4a4f-8700-52f57034549d.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/2XPNDBCR3D7E76",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Music"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Tech"
+      }
+    ]
+  },
+  {
+    "id": "1353281",
+    "name": "CareerLens AI",
+    "slug": "careerlens-ai",
+    "tagline": "Free Visual ATS Checker & Multilingual AI Resume Builder",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/525c91b1-e5ac-48ba-8d4d-f9d69aafdd43.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/TGRHLLGRZUOGKZ",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Career"
+      }
+    ]
+  },
+  {
+    "id": "1352806",
+    "name": "Prepco",
+    "slug": "prepco",
+    "tagline": "Mealprep companion for amateur runners with a family to feed",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/8ed98de9-4e6f-4425-a70d-ca28abb5d474.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/M2SW6RKEYLHOGS",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Health & Fitness"
+      },
+      {
+        "name": "Cooking"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1353473",
+    "name": "RTI Copilot",
+    "slug": "rti-copilot",
+    "tagline": "Turn a civic complaint into an RTI that gets answered",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/0f3f77c1-db4e-48d7-a100-8e2923180419.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/AQEN52543B6MTH",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "User Experience"
+      },
+      {
+        "name": "Tech"
+      }
+    ]
+  },
+  {
+    "id": "1352079",
+    "name": "hey Morse",
+    "slug": "hey-morse",
+    "tagline": "Marketing data in Claude, ChatGPT, vibe-reports, plus skills",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b3d5ee6f-7b79-47c1-b110-76b5730093d3.gif?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/G7YVLRQINOU52C",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352744",
+    "name": "Underseal",
+    "slug": "underseal",
+    "tagline": "Encrypted AI decisions for data you can't share",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/cd9ec343-95df-4165-8181-d800be1ba76f.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/A6DBFLMB2ZGZT2",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Privacy"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Encryption"
+      }
+    ]
+  },
+  {
+    "id": "1350663",
+    "name": "ABBYY FineParser",
+    "slug": "abbyy-fineparser",
+    "tagline": "Self-hosted document parsing that cuts LLM tokens by 40%",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/59606a46-422b-4dd7-a0e2-3363a2f52d4d.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/STWVOBR2GR73II",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "API"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1351719",
+    "name": "SpaceSweep",
+    "slug": "spacesweep",
+    "tagline": "Bulk-clean & ZIP-backup ChatGPT images safely in 1 click",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/0e5f0241-3e83-412a-ab4c-a98831cb9915.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/UOJ6ATYMXGQXYR",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Chrome Extensions"
+      },
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352079",
+    "name": "hey Morse",
+    "slug": "hey-morse",
+    "tagline": "Marketing data in Claude, ChatGPT, vibe-reports, plus skills",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b3d5ee6f-7b79-47c1-b110-76b5730093d3.gif?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/G7YVLRQINOU52C",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1353281",
+    "name": "CareerLens AI",
+    "slug": "careerlens-ai",
+    "tagline": "Free Visual ATS Checker & Multilingual AI Resume Builder",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/525c91b1-e5ac-48ba-8d4d-f9d69aafdd43.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/TGRHLLGRZUOGKZ",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Career"
+      }
+    ]
+  },
+  {
+    "id": "1348940",
+    "name": "Idea Excavator",
+    "slug": "idea-excavator",
+    "tagline": "Research that ends in a decision, not a spreadsheet",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/c5b99f39-97d6-43e7-837d-e554ed6ae34b.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/VINI5W76LVTKP6",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Web App"
+      },
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1228420",
+    "name": "sprkly",
+    "slug": "sprkly",
+    "tagline": "Your social scheduler, DM bot and analytics. Now one app.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/7195a778-e93f-496c-9bb1-c0baf4d2e0ec.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/5RLQGSLKUG2QTS",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Instagram"
+      },
+      {
+        "name": "Social Media"
+      }
+    ]
+  },
+  {
+    "id": "1352744",
+    "name": "Underseal",
+    "slug": "underseal",
+    "tagline": "Encrypted AI decisions for data you can't share",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/cd9ec343-95df-4165-8181-d800be1ba76f.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/A6DBFLMB2ZGZT2",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Privacy"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Encryption"
+      }
+    ]
+  },
+  {
+    "id": "1352187",
+    "name": "ReviewCraft 2026",
+    "slug": "reviewcraft-2026",
+    "tagline": "100% offline single-file HTML performance review studio",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/978a6ee9-e5b5-44d1-97c6-90c8a229d368.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/66VM5FGM7CQFF3",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Privacy"
+      },
+      {
+        "name": "Career"
+      }
+    ]
+  },
+  {
+    "id": "1347630",
+    "name": "Skillfiles",
+    "slug": "skillfiles",
+    "tagline": "Share Agent Skills between Claude Code and Codex over MCP",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/18ecd0dd-0b20-494d-a0a0-cca7ff288bb7/5b7dd3ca4396ea5a2f7408a932a6fd6614d7d4162f3a372af7f01f01c8a01cb8.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/KTSXYKV4SMZB4Y",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1353375",
+    "name": "IELTS Helper",
+    "slug": "ielts-helper",
+    "tagline": "Free IELTS mock tests, drills and AI feedback",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/8d6c869a-f724-487c-9bb5-a316d7d595e3.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/ZU2772D5TEHGZC",
+    "category": "education",
+    "topics": [
+      {
+        "name": "Education"
+      },
+      {
+        "name": "Languages"
+      },
+      {
+        "name": "Online Learning"
+      }
+    ]
+  },
+  {
+    "id": "1351829",
+    "name": "AiVolo",
+    "slug": "aivolo",
+    "tagline": "One workspace for 40+ AI image and video models",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/e91e693d-a19f-4991-9697-086658522c99.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/MXD2HONSA5U4K4",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Design Tools"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1353281",
+    "name": "CareerLens AI",
+    "slug": "careerlens-ai",
+    "tagline": "Free Visual ATS Checker & Multilingual AI Resume Builder",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/525c91b1-e5ac-48ba-8d4d-f9d69aafdd43.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/TGRHLLGRZUOGKZ",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Career"
+      }
+    ]
+  },
+  {
+    "id": "1353473",
+    "name": "RTI Copilot",
+    "slug": "rti-copilot",
+    "tagline": "Turn a civic complaint into an RTI that gets answered",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/0f3f77c1-db4e-48d7-a100-8e2923180419.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/AQEN52543B6MTH",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "User Experience"
+      },
+      {
+        "name": "Tech"
+      }
+    ]
+  },
+  {
+    "id": "1352744",
+    "name": "Underseal",
+    "slug": "underseal",
+    "tagline": "Encrypted AI decisions for data you can't share",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/cd9ec343-95df-4165-8181-d800be1ba76f.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/A6DBFLMB2ZGZT2",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Privacy"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Encryption"
+      }
+    ]
+  },
+  {
+    "id": "1353218",
+    "name": "Kalama",
+    "slug": "kalama",
+    "tagline": "Things to do in your city on one map, plus an AI day planner",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/32169766-dbf6-415b-afbf-ec8a21c8a2fb.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/OYXFNL7DZDXROW",
+    "category": "ai-tool",
+    "topics": [
+      {
+        "name": "Android"
+      },
+      {
+        "name": "iOS"
+      },
+      {
+        "name": "Maps"
+      }
+    ]
+  },
+  {
+    "id": "1351887",
+    "name": "onlaynkredit.az",
+    "slug": "onlaynkredit-az",
+    "tagline": "Compare loans in Azerbaijan with AI-based credit scoring",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/130d613e-ea31-43e4-8264-bf906c294593/eecf488bacd099a142b30845fb547835f0d6295134a20ad197745adcdd79bad0.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/7UOLZIIDJ2ID55",
+    "category": "finance",
+    "topics": [
+      {
+        "name": "Fintech"
+      },
+      {
+        "name": "Personal Finance"
+      }
+    ]
+  },
+  {
+    "id": "1352079",
+    "name": "hey Morse",
+    "slug": "hey-morse",
+    "tagline": "Marketing data in Claude, ChatGPT, vibe-reports, plus skills",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b3d5ee6f-7b79-47c1-b110-76b5730093d3.gif?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/G7YVLRQINOU52C",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1351754",
+    "name": "Final Crypto Tool",
+    "slug": "final-crypto-tool",
+    "tagline": "AI Crypto & ETF Portfolio Simulator, Risk Monitor & Insights",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/10b5d95e-c1eb-4976-a853-b9b105af6ffe.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/5IG4WHB4NNMBKY",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Investing"
+      },
+      {
+        "name": "Crypto"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1347630",
+    "name": "Skillfiles",
+    "slug": "skillfiles",
+    "tagline": "Share Agent Skills between Claude Code and Codex over MCP",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/18ecd0dd-0b20-494d-a0a0-cca7ff288bb7/5b7dd3ca4396ea5a2f7408a932a6fd6614d7d4162f3a372af7f01f01c8a01cb8.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/KTSXYKV4SMZB4Y",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352744",
+    "name": "Underseal",
+    "slug": "underseal",
+    "tagline": "Encrypted AI decisions for data you can't share",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/cd9ec343-95df-4165-8181-d800be1ba76f.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/A6DBFLMB2ZGZT2",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Privacy"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Encryption"
+      }
+    ]
+  },
+  {
+    "id": "1352806",
+    "name": "Prepco",
+    "slug": "prepco",
+    "tagline": "Mealprep companion for amateur runners with a family to feed",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/8ed98de9-4e6f-4425-a70d-ca28abb5d474.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/M2SW6RKEYLHOGS",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Health & Fitness"
+      },
+      {
+        "name": "Cooking"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1353281",
+    "name": "CareerLens AI",
+    "slug": "careerlens-ai",
+    "tagline": "Free Visual ATS Checker & Multilingual AI Resume Builder",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/525c91b1-e5ac-48ba-8d4d-f9d69aafdd43.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/TGRHLLGRZUOGKZ",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Career"
+      }
+    ]
+  },
+  {
+    "id": "1352806",
+    "name": "Prepco",
+    "slug": "prepco",
+    "tagline": "Mealprep companion for amateur runners with a family to feed",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/8ed98de9-4e6f-4425-a70d-ca28abb5d474.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/M2SW6RKEYLHOGS",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Health & Fitness"
+      },
+      {
+        "name": "Cooking"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1351829",
+    "name": "AiVolo",
+    "slug": "aivolo",
+    "tagline": "One workspace for 40+ AI image and video models",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/e91e693d-a19f-4991-9697-086658522c99.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/MXD2HONSA5U4K4",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Design Tools"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352317",
+    "name": "SitePulse",
+    "slug": "sitepulse",
+    "tagline": "Understand Your Website. Improve Everything",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/a47e789d-6e30-4152-981a-83ad464d7e73.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/FN2IH7K4QPIG4T",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "SEO"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1316248",
+    "name": "canEYE",
+    "slug": "caneye",
+    "tagline": "Let AI do the work. You decide where it stops.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/c2957630-ba0b-4b39-9ef2-45e0352f87a3.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/R4UAXZMQMYMF2L",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Tech"
+      },
+      {
+        "name": "Shopping"
+      }
+    ]
+  },
+  {
+    "id": "1347782",
+    "name": "ZBlur",
+    "slug": "zblur",
+    "tagline": "100% local AI batch blur for faces, PII & chat screenshots",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/a9f58d86-468d-4ab3-acfa-d39c5c5bee47.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/K4PPLLXKFNCOQO",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Privacy"
+      },
+      {
+        "name": "Photography"
+      }
+    ]
+  },
+  {
+    "id": "1352079",
+    "name": "hey Morse",
+    "slug": "hey-morse",
+    "tagline": "Marketing data in Claude, ChatGPT, vibe-reports, plus skills",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b3d5ee6f-7b79-47c1-b110-76b5730093d3.gif?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/G7YVLRQINOU52C",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1351110",
+    "name": "Deià",
+    "slug": "dei",
+    "tagline": "Your travel taste is not their training data",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/cca1c043-5cb2-42e9-a097-58879463be06.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/E67U2ZRSI24DOO",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Privacy"
+      },
+      {
+        "name": "Travel"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1348487",
+    "name": "Meta Lead Ads AI Router (n8n)",
+    "slug": "meta-lead-ads-ai-router-n8n",
+    "tagline": "Qualify Meta Leads in n8n + HubSpot, Slack & Free Starter",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/9fde443a-9f65-4703-b549-8ceaa342f6c4/4a3707425ca1882c7f84064c9c48e02d499b6b8ae384d0ff2cf24e9d0751edf1.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/QHOWZ2XTYEBKWQ",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "GitHub"
+      }
+    ]
+  },
+  {
+    "id": "1313029",
+    "name": "Komuta",
+    "slug": "komuta",
+    "tagline": "Deploy and run your apps by asking your AI",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b4bae708-2070-4820-b88c-fb9aee6171de.gif?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/URRK6NNFLURGDJ",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Database"
+      }
+    ]
+  },
+  {
+    "id": "1352222",
+    "name": "Snapful",
+    "slug": "snapful",
+    "tagline": "Four product shots from one phone photo",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/27b7bd87-9c01-4a0b-ab0c-6a5af6f70935.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/E5BM3JSHODBPOK",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Photography"
+      },
+      {
+        "name": "E-Commerce"
+      }
+    ]
+  },
+  {
+    "id": "1352618",
+    "name": "Synth AI",
+    "slug": "synth-ai",
+    "tagline": "Your Default Digital Assistant",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/3e44fe19-82a1-46cd-9643-f8abb3b0cf05.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/52MI2XZ4BPAXZF",
+    "category": "image",
+    "topics": [
+      {
+        "name": "SaaS"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Tech"
+      }
+    ]
+  },
+  {
+    "id": "1352806",
+    "name": "Prepco",
+    "slug": "prepco",
+    "tagline": "Mealprep companion for amateur runners with a family to feed",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/8ed98de9-4e6f-4425-a70d-ca28abb5d474.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/M2SW6RKEYLHOGS",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Health & Fitness"
+      },
+      {
+        "name": "Cooking"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1349057",
+    "name": "TENMYTH",
+    "slug": "tenmyth",
+    "tagline": "BaZi archetypes, transparent calculator & art cards — no AI",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/cc0759e6-e736-4eb9-b817-a27c0ac3cc19.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/PN5TA25KMGXOEP",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Web App"
+      },
+      {
+        "name": "Art"
+      },
+      {
+        "name": "Lifestyle"
+      }
+    ]
+  },
+  {
+    "id": "1351973",
+    "name": "NightPager",
+    "slug": "nightpager",
+    "tagline": "AI receptionist that answers the calls plumbers miss",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/1584d8cf-c7a0-4941-842f-cb420cddf14a.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/LQWLFKIXL4KSLL",
+    "category": "chatbot",
+    "topics": [
+      {
+        "name": "Customer Communication"
+      },
+      {
+        "name": "SaaS"
+      }
+    ]
+  },
+  {
+    "id": "1353082",
+    "name": "Clavia",
+    "slug": "clavia",
+    "tagline": "AI sales assistant on WhatsApp for clinics + built-in CRM",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/f640f178-519d-4e8d-8aca-ea7a9731f5dc.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/BZT54XPOYEBZFL",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Sales"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Health"
+      }
+    ]
+  },
+  {
+    "id": "1350744",
+    "name": "HTMLRadar",
+    "slug": "htmlradar",
+    "tagline": "Send your web page. See which part each person read.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/e2ea0ed4-0eba-41e4-a2e1-f1c2c885accd.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/YCY3LEFSVM5JZ3",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Fundraising"
+      }
+    ]
+  },
+  {
+    "id": "1352079",
+    "name": "hey Morse",
+    "slug": "hey-morse",
+    "tagline": "Marketing data in Claude, ChatGPT, vibe-reports, plus skills",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b3d5ee6f-7b79-47c1-b110-76b5730093d3.gif?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/G7YVLRQINOU52C",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352150",
+    "name": "YouTube to Social Engine (n8n)",
+    "slug": "youtube-to-social-engine-n8n",
+    "tagline": "Turn YouTube videos into X threads & LinkedIn posts in 60s",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/a471ec00-7592-43f0-86d2-ace465dbf38b.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/RPX3ZUTID26V22",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "No-Code"
+      }
+    ]
+  },
+  {
+    "id": "1353225",
+    "name": "RunSplit",
+    "slug": "runsplit",
+    "tagline": "See the exact step where your agent changed",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/2d39bb90-de93-4774-a2c1-f6324f58f461.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/L2AJBJDZONVGUF",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "GitHub"
+      }
+    ]
+  },
+  {
+    "id": "1352187",
+    "name": "ReviewCraft 2026",
+    "slug": "reviewcraft-2026",
+    "tagline": "100% offline single-file HTML performance review studio",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/978a6ee9-e5b5-44d1-97c6-90c8a229d368.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/66VM5FGM7CQFF3",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Privacy"
+      },
+      {
+        "name": "Career"
+      }
+    ]
+  },
+  {
+    "id": "1353267",
+    "name": "Who Says So",
+    "slug": "who-says-so",
+    "tagline": "Read every YouTube comment to find questions and real data",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/4a4a8c44-4895-445a-a4bb-6086bdef8476.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/ZBNLRDVMLOKLON",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "YouTube"
+      }
+    ]
+  },
+  {
+    "id": "1350744",
+    "name": "HTMLRadar",
+    "slug": "htmlradar",
+    "tagline": "Send your web page. See which part each person read.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/e2ea0ed4-0eba-41e4-a2e1-f1c2c885accd.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/YCY3LEFSVM5JZ3",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Fundraising"
+      }
+    ]
+  },
+  {
+    "id": "1316248",
+    "name": "canEYE",
+    "slug": "caneye",
+    "tagline": "Let AI do the work. You decide where it stops.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/c2957630-ba0b-4b39-9ef2-45e0352f87a3.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/R4UAXZMQMYMF2L",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Tech"
+      },
+      {
+        "name": "Shopping"
+      }
+    ]
+  },
+  {
+    "id": "1352079",
+    "name": "hey Morse",
+    "slug": "hey-morse",
+    "tagline": "Marketing data in Claude, ChatGPT, vibe-reports, plus skills",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b3d5ee6f-7b79-47c1-b110-76b5730093d3.gif?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/G7YVLRQINOU52C",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1353311",
+    "name": "TextKit",
+    "slug": "textkit",
+    "tagline": "4 free text tools: clean AI text, count words, convert case",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/138bcfb0-12a1-443d-8064-27e90f738ee5.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/D333R5QVBHIFDU",
+    "category": "productivity",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Writing"
+      },
+      {
+        "name": "Marketing"
+      }
+    ]
+  },
+  {
+    "id": "1352222",
+    "name": "Snapful",
+    "slug": "snapful",
+    "tagline": "Four product shots from one phone photo",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/27b7bd87-9c01-4a0b-ab0c-6a5af6f70935.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/E5BM3JSHODBPOK",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Photography"
+      },
+      {
+        "name": "E-Commerce"
+      }
+    ]
+  },
+  {
+    "id": "1352870",
+    "name": "CurveOwl",
+    "slug": "curveowl",
+    "tagline": "Smart image to cut-ready SVG, plus a free AI upscaler",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b390369c-33b1-49e5-bbf0-0bda7de448a8.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/MA2W7DMXWCVMQ4",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Design Tools"
+      },
+      {
+        "name": "Productivity"
+      }
+    ]
+  },
+  {
+    "id": "1351755",
+    "name": "OrangeToffee",
+    "slug": "orangetoffee",
+    "tagline": "Rankings of Indian products from real buyer reviews",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/7172276e-17d8-43a9-8547-f0b67915e3d2.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/QHCUEELF7JOG6G",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Tech"
+      },
+      {
+        "name": "Shopping"
+      }
+    ]
+  },
+  {
+    "id": "1352413",
+    "name": "NOT JUST WEATHER",
+    "slug": "not-just-weather",
+    "tagline": "Know what to wear for the weather.",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/bbe5171d-8fb2-497d-8798-bacf455ddbc9.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/BWMGZ4HINB6UYU",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Fashion"
+      },
+      {
+        "name": "Weather"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352806",
+    "name": "Prepco",
+    "slug": "prepco",
+    "tagline": "Mealprep companion for amateur runners with a family to feed",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/8ed98de9-4e6f-4425-a70d-ca28abb5d474.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/M2SW6RKEYLHOGS",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Health & Fitness"
+      },
+      {
+        "name": "Cooking"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1353220",
+    "name": "FARO",
+    "slug": "faro",
+    "tagline": "An AI assistant for work and life in English and Spanish",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/947cbef5-9a95-43b8-991b-7494d3f48f7d.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/5HRHOMS2LJMJWP",
+    "category": "coding",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Developer Tools"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1351283",
+    "name": "SquadRoom",
+    "slug": "squadroom",
+    "tagline": "Hire AI agents for support, sales and finance",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/43403889-c868-47cd-abd7-2204b14d4301.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/UE5FQNBYQ4J2VR",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "SaaS"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1352870",
+    "name": "CurveOwl",
+    "slug": "curveowl",
+    "tagline": "Smart image to cut-ready SVG, plus a free AI upscaler",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b390369c-33b1-49e5-bbf0-0bda7de448a8.svg?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/MA2W7DMXWCVMQ4",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Design Tools"
+      },
+      {
+        "name": "Productivity"
+      }
+    ]
+  },
+  {
+    "id": "1352079",
+    "name": "hey Morse",
+    "slug": "hey-morse",
+    "tagline": "Marketing data in Claude, ChatGPT, vibe-reports, plus skills",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/b3d5ee6f-7b79-47c1-b110-76b5730093d3.gif?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/G7YVLRQINOU52C",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Marketing"
+      },
+      {
+        "name": "Artificial Intelligence"
+      }
+    ]
+  },
+  {
+    "id": "1351887",
+    "name": "onlaynkredit.az",
+    "slug": "onlaynkredit-az",
+    "tagline": "Compare loans in Azerbaijan with AI-based credit scoring",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/130d613e-ea31-43e4-8264-bf906c294593/eecf488bacd099a142b30845fb547835f0d6295134a20ad197745adcdd79bad0.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/7UOLZIIDJ2ID55",
+    "category": "finance",
+    "topics": [
+      {
+        "name": "Fintech"
+      },
+      {
+        "name": "Personal Finance"
+      }
+    ]
+  },
+  {
+    "id": "1322840",
+    "name": "Grammar Flow",
+    "slug": "grammar-flow",
+    "tagline": "AI keyboard for iPhone and Android, now on Windows and Mac",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/9d0020f5-933c-4841-b34d-11d2b6de5c40.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/G2KMU7SCT2JMT4",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Android"
+      },
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Writing"
+      }
+    ]
+  },
+  {
+    "id": "1347541",
+    "name": "OwlSlide",
+    "slug": "owlslide",
+    "tagline": "AI lecture slide explainer: page-by-page, side by side",
+    "tagline_zh": "",
+    "thumbnail": "https://ph-files.imgix.net/965ba65b-9353-4791-bffa-9a2d7e4fc6d7.png?auto=format",
+    "votesCount": 0,
+    "commentsCount": 1,
+    "createdAt": "2026-12-10T08:01:00Z",
+    "website": "https://www.producthunt.com/r/RSKW4WHIOQ2NZC",
+    "category": "image",
+    "topics": [
+      {
+        "name": "Productivity"
+      },
+      {
+        "name": "Education"
       },
       {
         "name": "Artificial Intelligence"
